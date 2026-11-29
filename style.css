@@ -11,7 +11,7 @@ body {
     background-repeat:no-repeat;
     background-size:cover;
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
+    background-color:white;
 }
 
 header {
@@ -19,9 +19,9 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 60px;
-    background-color: #f5f5f5;
-    opacity:0.3;
-    color:black;
+    background-color:black;
+   
+    color:white;
 }
 
 nav {
@@ -30,7 +30,7 @@ nav {
 }
 
 nav a {
-    color: black;
+    color: white;
     text-decoration: none;
 }
 
