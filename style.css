@@ -32,7 +32,7 @@ nav a {
 }
 
 main {
-    min-height=100vh;
+    min-height:100vh;
     background-image:url(photo_2026-11-28_20-11-09.jpg);
     background-position:center;
     background-repeat:no-repeat;
